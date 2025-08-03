@@ -73,7 +73,7 @@ python main.py --mode record --algo dqn --model_path models/dqn/wombguard_dqn_mo
 
 ---
 
-## 📊 Algorithms implemented
+## Algorithms implemented
 
 | Algorithm | Type            | Implementation    |
 | --------- | --------------- | ----------------- |
@@ -129,14 +129,13 @@ The environment is visualized using **Pygame** with:
 
 ---
 
-## 📈 Results Summary
-
-* **Best Model**: DQN
+## Best Model: DQN
 
 ---
 
 ## Author
 
 **Geofrey Tumwesigye**
+
 
 
