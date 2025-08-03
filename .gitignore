@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Data/logs
+logs/
+tensorboard_logs/
+
+# System
+.DS_Store

@@ -1,0 +1,11 @@
+gymnasium==0.29.1
+pybullet==3.2.5
+stable-baselines3==2.2.1
+torch==2.0.1
+numpy==1.25.2
+matplotlib==3.7.2
+imageio==2.31.1
+opencv-python==4.9.0.80
+pygame-ce
+tensorboard
+
